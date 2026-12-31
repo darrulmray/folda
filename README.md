@@ -100,7 +100,7 @@ The price result led the team to choose low-cost parts.
 | Member | Main contributions |
 | --- | --- |
 | **Darryl Rayray** | Arduino code lead, wiring and electronics, code testing, market survey |
-| Erich Ly | Arduino code support, parts sourcing |
+| Erich Ly | Parts sourcing |
 | Tyler Chamberlain | CAD design, 3D printing, project schedule |
 | Sarah Chang | CAD design, research |
 | Aung Hein | Market survey, presentation design, test documentation |
